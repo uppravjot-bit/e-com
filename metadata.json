@@ -1,0 +1,6 @@
+{
+  "name": "Maison Edit — Build Your Look",
+  "description": "Maison Edit virtual try-on fashion studio with live outfit compositing, 360° turntable, AR preview, and style & fit analysis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
